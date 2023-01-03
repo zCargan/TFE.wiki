@@ -56,4 +56,13 @@ Comme dis plus haut, l'id de chaque exercice réalisé s'ajoutera au profil de l
 **Au niveau de la gestion de l'application** : 
 
 
-Tous les squelettes des exercices créés par les utilisateurs devront être enregistré dans la base de données
+Tous les squelettes des exercices créés par les utilisateurs devront être enregistré dans la base de données. 
+
+La structure de sauvegarde des exercices seront sous la forme d'un fichier json : 
+
+```
+{
+ "nom_exercice" : xxx,
+ "categorie_exercice"" : xx
+}
+```
