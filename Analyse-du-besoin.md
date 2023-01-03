@@ -24,7 +24,7 @@ Tous les utilisateurs qui utiliseront l'application ne saurons pas tous lire les
 
 # **Au niveau utilisateur**: 
 
-## - une base de données contenant les comptes utilsateurs de notre application ; 
+- une **base de données** contenant les comptes utilsateurs de notre application ; 
 
 Les identifiants des encadrants des jeunes utilsateurs auront la possibilitée de se créer un compte afin de constater l'évolution de l'enfant. 
 Grâce à ce compte, ils pourront consulter l'historique de réalisation des exercices avec leurs taux de réussites.
