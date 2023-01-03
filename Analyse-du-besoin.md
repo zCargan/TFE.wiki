@@ -2,7 +2,7 @@ Ma cliente désire une application permettant de réaliser de façon simple et i
 
 ---
 
-**Au niveau des interfaces**, nous retrouvons les besoins suivants : 
+# **Au niveau des interfaces**: 
 
 Il faut donc une application très visuelle aussi bien pour ma cliente que pour ses jeunes utilisateurs. 
 
@@ -22,7 +22,7 @@ Tous les utilisateurs qui utiliseront l'application ne saurons pas tous lire les
 
 ---
 
-**Au niveau utilisateur**, nous avons besoin : 
+# **Au niveau utilisateur**: 
 
 - une base de données contenant les comptes utilsateurs de notre application ; 
 
@@ -53,7 +53,7 @@ Comme dis plus haut, l'id de chaque exercice réalisé s'ajoutera au profil de l
 
 ---
 
-**Au niveau de la gestion de l'application** : 
+# **Au niveau de la gestion de l'application** : 
 
 
 Le code des modules sera stocké dans l'application, et les pages se créeront lorsque l'utilsateur cliquera sur l'appel de cette page. Le module sera chargée avec les paramètres relatifs à ce dernier (paramètre spécifique stocké dans la base de données). 
