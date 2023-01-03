@@ -17,6 +17,7 @@
 5. [Backlog]
 6. [Méthodologie]
 7. [Architecture schémas]
+   - [Choix de technologies](https://github.com/zCargan/TFE/wiki/Choix-des-technologies)
 8. [Testing]
 9. [Sécurité]
 10. [Devops]
