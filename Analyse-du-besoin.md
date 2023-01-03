@@ -66,11 +66,61 @@ La structure de sauvegarde des exercices seront sous la forme d'un fichier json 
  "annee_creation" : xxx,
  "categorie_global_feuille" : xxx,
  "categorie_specifique_feuille" : xxx,
- "annee_cible" : xxx,
+ "annee_scolaire" : xxx,
  "exercice_n" : {
                  "titre_exercice" : xxx,
+                 "consigne_exercice" : xxx,
                  "module_exercice" : xxx,
+                 "variable_exercice" : xxx,
                  "solution_exercice" : xxx
                  }
 }
 ```
+
+Ci dessus est repris la structure d'une feuille d'exercice liée à l'application. Nous avons plusieurs champs à remplir afin de pouvoir proposer la feuille d'exercice aux utilisateurs : 
+
+* nom_feuille : 
+
+représente le nom données à la feuille d'exercice.
+
+* annee_creation : 
+
+Les programmes scolaires changeant, l'année de création est un élement important à ajouter sur la feuille d'exercice. De la sorte, nous savons nous remettre dans le contexte du programme scolaire au moment de la création de la feuille.
+
+* categorie_global_feuille : 
+
+Ceci précise dans quel branche de l'enseignement nous nous trouvons (exemple : mathématique).
+
+* categorie_specifique_feuille : 
+
+Précise dans quelle sous catégorie de la branche nous nous trouvons. En reprennant l'exemple des mathématiques, nous avons différentes sous catégories de cette dernière : algèbre, numération, ... 
+
+* annee_scolaire : 
+
+Précise pour quelle année primaire la feuille a été penser et réaliser.
+
+* exercice_n : 
+
+exercice_n est l'exemple d'un des exercices que l'enseignant a possiblement ajouter à sa feuille d'exercice. 
+
+Ce dernier est constituer lui même des informations suivantes : 
+
+- titre_exercice : 
+
+Permet de donner un titre à l'exercice_n
+
+- consigne_exercice : 
+
+Permet à l'enseignants d'expliquer et de détailler les attentes ainsi que la réalisation de l'exercice.
+
+- module_exercice : 
+
+Précise quel module est lié à cet exercice
+
+- variable_exercice : 
+
+Précise quel sont les variables liées à ce module d'exercice, afin de pouvoir lui fournir les valeurs nécessaire pour la réalisation de l'exercice
+
+- solution_exercice : 
+
+Précise l'état de fin attendu pour la réalisation de l'exercice. Permet de pouvoir auto-corrigé l'exercice une fois ce dernier terminé.
