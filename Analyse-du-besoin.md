@@ -22,4 +22,31 @@ Tous les utilisateurs qui utiliseront l'application ne saurons pas tous lire les
 
 ---
 
-Au niveau fonctionnel, nous avons besoin de : 
+Au niveau fonctionnel, nous avons besoin : 
+
+- une base de données contenant les comptes utilsateurs de notre application ; 
+
+Les identifiants des encadrants des jeunes utilsateurs auront la possibilitée de se créer un compte afin de constater l'évolution de l'enfant. 
+Grâce à ce compte, ils pourront consulter l'historique de réalisation des exercices avec leurs taux de réussites.
+
+Ce suivis d'utilisation se fera grâce à la connection à un compte. 
+
+Une fois l'utilsateur connecté, et une fois des exercices effectués, l'exercice réalisé sera enregistré sur la base de données avec les informations suivantes :
+
+
+1) L'id de l'exercice réalisé
+2) Le pourcentage de réussite de cet exercice en question
+3) La date de réalisation de l'exercice
+4) Le temps mis à effectué l'exercice
+
+
+La session lié à l'utilisateur étant enregistrée, l'id de ce dernier sera lié au profil de l'utilisateur. De la sorte, il pourra consulter l'historique de réalisation des exerices réaliser.
+
+Il pourra repasser, en fonction des résultats, sur la matière problématique afin de rattrapper les points de matière faisant défault.
+
+
+La création des comptes utilisateurs ne demandent pas beaucoup d'informations : Uniquement une adresse email ainsi qu'un mot de passe pour pouvoir accéder aux différentes fonctionnalitées de l'application.
+
+De la sorte, les fonctionnalitées fournies par la création d'un compte sont utilisable de manière entierement anonyme, rendant les utilisateurs inconnus.
+
+Comme dis plus haut, l'id de chaque exercice réalisé s'ajoutera au profil de l'utilsateur.
