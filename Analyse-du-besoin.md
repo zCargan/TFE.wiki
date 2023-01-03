@@ -55,6 +55,7 @@ Comme dis plus haut, l'id de chaque exercice réalisé s'ajoutera au profil de l
 
 # **Au niveau de la gestion de l'application** : 
 
+### Modules: 
 
 Le code des modules sera **stocké dans l'application**, et les pages se créeront lorsque l'utilsateur cliquera sur l'appel de cette page. Le module sera chargée avec les paramètres relatifs à ce dernier (paramètre spécifique stocké dans la base de données). 
 
@@ -66,6 +67,8 @@ Lors de la création d'un exercice, l'application doit proposer un outil de cré
 Quand l'enseignant cliquera sur le module, des champs doivent lui apparaitre afin d'entrer les variables qu'il souhaite pour son exercice. 
 
 En fonction des paramètres rentrés, le module se créera sous ses yeux afin de constater visualement ce que l'utilsateur est en train de créer, et se rendre compte si oui ou non il correspond à ce qu'il désire
+
+### Squelettes des feuilles
 
 Tous les squelettes des exercices créés par les utilisateurs devront être enregistré dans la base de données. 
 
