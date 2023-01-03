@@ -50,3 +50,9 @@ La création des comptes utilisateurs ne demandent pas beaucoup d'informations :
 De la sorte, les fonctionnalitées fournies par la création d'un compte sont utilisable de manière entierement anonyme, rendant les utilisateurs inconnus.
 
 Comme dis plus haut, l'id de chaque exercice réalisé s'ajoutera au profil de l'utilsateur.
+
+
+<br>
+
+
+Tous les squelettes des exercices créés par les utilisateurs devront être enregistré dans la base de données
