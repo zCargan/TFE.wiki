@@ -1,16 +1,25 @@
 # Table des Matières
 
-0. [Accueil]
-1. [Client de mon TFE]
+1. [Accueil]
+2. [Client de mon TFE]
    - [Description des attentes du projet]
    - [Descriptions du profil des utilisateurs cibles]
    - [Réunions]
-2. [Outil de gestion]
+3. [Outil de gestion]
    - [Outil de gestion des tâches]
    - [Outil de gestion du temps](https://github.com/zCargan/TFE/wiki/Outil-de-gestion-du-temps)
    - [Outil de gestion du code](https://github.com/zCargan/TFE)
-3. [Présentation du projet]
+4. [Présentation du projet]
    - [Description]
    - [Maquette](https://github.com/zCargan/TFE/wiki/Maquettes)
    - [Valeur ajoutée]
    - [Contraintes]
+5. [Backlog]
+6. [Méthodologie]
+7. [Architecture schémas]
+8. [Testing]
+9. [Sécurité]
+10. [Devops]
+11. [RGPD]
+12. [Appréciation personnelle]
+13. [Bilbiographie]
