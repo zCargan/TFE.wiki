@@ -62,7 +62,15 @@ La structure de sauvegarde des exercices seront sous la forme d'un fichier json 
 
 ```
 {
- "nom_exercice" : xxx,
- "categorie_exercice"" : xx
+ "nom_feuille" : xxx,
+ "annee_creation" : xxx,
+ "categorie_global_feuille" : xxx,
+ "categorie_specifique_feuille" : xxx,
+ "annee_cible" : xxx,
+ "exercice_n" : {
+                 "titre_exercice" : xxx,
+                 "module_exercice" : xxx,
+                 "solution_exercice" : xxx
+                 }
 }
 ```
