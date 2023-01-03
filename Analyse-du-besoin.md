@@ -1,5 +1,9 @@
 Ma cliente désire une application permettant de réaliser de façon simple et intuitive des exercices complets et dynamiques pour ses enfants de 1er année primaire.
 
+---
+
+Au niveau de l'interfaces, nous retrouvons les besoins suivants : 
+
 Il faut donc une application très visuelle aussi bien pour ma cliente que pour ses jeunes utilisateurs. 
 
 L'application se doit de fournir des modules : 
