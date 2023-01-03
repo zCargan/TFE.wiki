@@ -22,7 +22,7 @@ Tous les utilisateurs qui utiliseront l'application ne saurons pas tous lire les
 
 ---
 
-Au niveau fonctionnel, nous avons besoin : 
+**Au niveau utilisateur**, nous avons besoin : 
 
 - une base de données contenant les comptes utilsateurs de notre application ; 
 
@@ -51,8 +51,9 @@ De la sorte, les fonctionnalitées fournies par la création d'un compte sont ut
 
 Comme dis plus haut, l'id de chaque exercice réalisé s'ajoutera au profil de l'utilsateur.
 
+---
 
-<br>
+**Au niveau de la gestion de l'application** : 
 
 
 Tous les squelettes des exercices créés par les utilisateurs devront être enregistré dans la base de données
