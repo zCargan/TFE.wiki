@@ -24,7 +24,7 @@ Tous les utilisateurs qui utiliseront l'application ne saurons pas tous lire les
 
 # **Au niveau utilisateur**: 
 
-- une base de données contenant les comptes utilsateurs de notre application ; 
+## - une base de données contenant les comptes utilsateurs de notre application ; 
 
 Les identifiants des encadrants des jeunes utilsateurs auront la possibilitée de se créer un compte afin de constater l'évolution de l'enfant. 
 Grâce à ce compte, ils pourront consulter l'historique de réalisation des exercices avec leurs taux de réussites.
@@ -56,7 +56,7 @@ Comme dis plus haut, l'id de chaque exercice réalisé s'ajoutera au profil de l
 # **Au niveau de la gestion de l'application** : 
 
 
-Le code des modules sera stocké dans l'application, et les pages se créeront lorsque l'utilsateur cliquera sur l'appel de cette page. Le module sera chargée avec les paramètres relatifs à ce dernier (paramètre spécifique stocké dans la base de données). 
+Le code des modules sera **stocké dans l'application**, et les pages se créeront lorsque l'utilsateur cliquera sur l'appel de cette page. Le module sera chargée avec les paramètres relatifs à ce dernier (paramètre spécifique stocké dans la base de données). 
 
 Des lors, le code du module sera appelé et la composant de l'exercice se créera grâce aux paramètres du module.
 
