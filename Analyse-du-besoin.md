@@ -66,7 +66,13 @@ Lors de la création d'un exercice, l'application doit proposer un outil de cré
 
 Quand l'enseignant cliquera sur le module, des champs doivent lui apparaitre afin d'entrer les variables qu'il souhaite pour son exercice. 
 
-En fonction des paramètres rentrés, le module se créera sous ses yeux afin de constater visualement ce que l'utilsateur est en train de créer, et se rendre compte si oui ou non il correspond à ce qu'il désire
+En fonction des paramètres rentrés, le module se créera sous ses yeux afin de constater visualement ce que l'utilsateur est en train de créer, et se rendre compte si oui ou non il correspond à ce qu'il désire.
+
+Si le module désiré est manquant, il devra être créer par l'administrateur de l'application afin de répondre aux besoins.
+
+Lors de son déploiement, l'application se doit d'être complète et d'au moins couvrir tout les types d'exercices papier de ma cliente, afin que dans un premier temps tout son cours puissent être adapté en format numérique.
+
+Par la suite, en fonction des nouveaux enseignants, l'application pourra être modifiée suite aux différentes demandes, afin d'être le plus polivalent et efficace possible.
 
 ### Squelettes des feuilles
 
