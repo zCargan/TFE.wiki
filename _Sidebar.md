@@ -11,6 +11,7 @@
    - [Outil de gestion du code](https://github.com/zCargan/TFE)
 4. [Présentation du projet]
    - [Description]
+   - [Analyse du besoin](https://github.com/zCargan/TFE/wiki/Analyse-du-besoin)
    - [Maquette](https://github.com/zCargan/TFE/wiki/Maquettes)
    - [Valeur ajoutée]
    - [Contraintes]
