@@ -2,7 +2,7 @@ Ma cliente désire une application permettant de réaliser de façon simple et i
 
 ---
 
-Au niveau de l'interfaces, nous retrouvons les besoins suivants : 
+**Au niveau des interfaces**, nous retrouvons les besoins suivants : 
 
 Il faut donc une application très visuelle aussi bien pour ma cliente que pour ses jeunes utilisateurs. 
 
@@ -19,3 +19,7 @@ L'application est pour des enfants. Cette dernière doit donc être adapté à l
 - Intuitives : 
 
 Tous les utilisateurs qui utiliseront l'application ne saurons pas tous lire les titres ainsi que les boutons de l'application. La redirection aux travers de celle ci doit donc se faire de sorte que tous types d'utilisateurs puissent naviguer aisément.
+
+---
+
+Au niveau fonctionnel, nous avons besoin de : 
