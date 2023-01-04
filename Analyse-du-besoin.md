@@ -31,25 +31,45 @@ Grâce à ce compte, ils pourront consulter l'historique de réalisation des exe
 
 Ce suivis d'utilisation se fera grâce à la connection à un compte. 
 
-Une fois l'utilsateur connecté, et une fois des exercices effectués, l'exercice réalisé sera enregistré sur la base de données avec les informations suivantes :
+Les informations relatives au compte seront les suivantes : 
 
 
-1) L'id de l'exercice réalisé
-2) Le pourcentage de réussite de cet exercice en question
-3) La date de réalisation de l'exercice
-4) Le temps mis à effectué l'exercice
+```
+{
+ "email" : xxx,
+ "password" : xxx
+ "exercices_realises": ["id1", "id2", ...]
+}
+```
+La création des comptes utilisateurs ne demandent pas beaucoup d'informations : Uniquement une adresse email ainsi qu'un mot de passe pour pouvoir accéder aux différentes fonctionnalitées de l'application.
+
+De la sorte, les fonctionnalitées fournies par la création d'un compte sont utilisable de manière entierement anonyme, rendant les utilisateurs inconnus : aucun nom ou prénom n'est demandé, aucune adresse n'est demandée.
+
+Le champs `email` contiendra l'email du compte, le champs `password` contiendra le mot de passe de l'utilisateur et le champs `exercices_realises` contiendra l'id de la session de l'exercice venant d'être réalisé.
+
+L'id de l'exercice fait référence à une autre donnée en base de données. Elle reprend des informations relatives à la réalisation d'un exercice. Les données reprises sont les suivantes : 
+
+{
+   "id" : xxx,
+   "pourcentage" : xxx,
+   "date" : xxx,
+   "temps" : xxx
+}
+
+* Le champs `id` contiendra l'id de l'exercice réaliser. 
+* Le champs `pourcentage` indique le taux de réussite de l'exercice réalisé
+* Le champs `date` indique la date précise de la réalisation de l'exercice
+* Le champs `temps` indique le temps lors de l'ouverture de l'exercice jusqu'à sa fermeture ; il représente le temps mis à effectué l'exercice
 
 
-La session lié à l'utilisateur étant enregistrée, l'id de ce dernier sera lié au profil de l'utilisateur. De la sorte, il pourra consulter l'historique de réalisation des exerices réaliser.
+Les données pour un utilisateur va donc croitre au fur et à mesure de l'utilisation de l'application, étant données qu'à chaque nouvel exercice réalisé, un nouvel `id` est ajouté au profil de l'utilisateur
+
+
 
 Il pourra repasser, en fonction des résultats, sur la matière problématique afin de rattrapper les points de matière faisant défault.
 
+Un historique de progression par rapport à un exercice sera disponible, afin de constater l'évolution de l'utilisateur pour cet exercice en question
 
-La création des comptes utilisateurs ne demandent pas beaucoup d'informations : Uniquement une adresse email ainsi qu'un mot de passe pour pouvoir accéder aux différentes fonctionnalitées de l'application.
-
-De la sorte, les fonctionnalitées fournies par la création d'un compte sont utilisable de manière entierement anonyme, rendant les utilisateurs inconnus.
-
-Comme dis plus haut, l'id de chaque exercice réalisé s'ajoutera au profil de l'utilsateur.
 
 ---
 
@@ -57,14 +77,14 @@ Comme dis plus haut, l'id de chaque exercice réalisé s'ajoutera au profil de l
 
 ### Modules: 
 
-Le code des modules sera **stocké dans l'application**, et les pages se créeront lorsque l'utilsateur cliquera sur l'appel de cette page. Le module sera chargée avec les paramètres relatifs à ce dernier (paramètre spécifique stocké dans la base de données). 
+Le code des modules sera **stocké dans l'application**, et les pages se créeront lorsque l'utilsateur cliquera sur l'appel de cette page. Le module sera chargée avec les paramètres relatifs à ce dernier (paramètres spécifiques stockés dans la base de données). 
 
-Des lors, le code du module sera appelé et la composant de l'exercice se créera grâce aux paramètres du module.
+Des lors, le code du module sera appelé et le composant de l'exercice se créera grâce aux paramètres du module.
 
 Lors de la création d'un exercice, l'application doit proposer un outil de création simplifié des exercices ;
 
 
-Quand l'enseignant cliquera sur le module, des champs doivent lui apparaitre afin d'entrer les variables qu'il souhaite pour son exercice. 
+Quand l'enseignant cliquera sur l'aide pour la création du module, des champs doivent lui apparaitre afin d'entrer les variables qu'il souhaite pour son exercice. 
 
 En fonction des paramètres rentrés, le module se créera sous ses yeux afin de constater visualement ce que l'utilsateur est en train de créer, et se rendre compte si oui ou non il correspond à ce qu'il désire.
 
