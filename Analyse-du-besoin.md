@@ -49,12 +49,15 @@ Le champs `email` contiendra l'email du compte, le champs `password` contiendra 
 
 L'id de l'exercice fait référence à une autre donnée en base de données. Elle reprend des informations relatives à la réalisation d'un exercice. Les données reprises sont les suivantes : 
 
+```
 {
    "id" : xxx,
    "pourcentage" : xxx,
    "date" : xxx,
    "temps" : xxx
 }
+```
+
 
 * Le champs `id` contiendra l'id de l'exercice réaliser. 
 * Le champs `pourcentage` indique le taux de réussite de l'exercice réalisé
