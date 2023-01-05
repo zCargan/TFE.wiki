@@ -5,7 +5,7 @@
    - [Présentation de mon client](https://github.com/zCargan/TFE/wiki/Présentation-de-mon-client)
    - [Description des attentes du projet](https://github.com/zCargan/TFE/wiki/Description-des-attentes-du-projet)
    - [Descriptions du profil des utilisateurs cibles](https://github.com/zCargan/TFE/wiki/Descriptions-du-profil-des-utilisateurs-cibles)
-   - [Réunions]
+   - [Réunions](https://github.com/zCargan/TFE/wiki/Réunions-avec-le-client)
 3. [Analyse du contenu du projet]
    - [Analyse du cours de mon client]
    - [Analyse des modules nécessaire pour l'adaptation des cours]
