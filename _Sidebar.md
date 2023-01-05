@@ -8,7 +8,7 @@
    - [Réunions]
 3. [Analyse du contenu du projet]
    - [Analyse du cours de mon client]
-   - [Analyse des modules nécessaire pour l'adaptation]
+   - [Analyse des modules nécessaire pour l'adaptation des cours]
 4. [Outil de gestion]
    - [Outil de gestion des tâches]
    - [Outil de gestion du temps](https://github.com/zCargan/TFE/wiki/Outil-de-gestion-du-temps)
