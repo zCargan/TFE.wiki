@@ -2,7 +2,7 @@
 
 1. [Accueil](https://github.com/zCargan/TFE/wiki/Accueil)
 2. [Client de mon TFE](https://github.com/zCargan/TFE/wiki/Client-de-mon-TFE)
-   - [Présentation de mon client]
+   - [Présentation de mon client](https://github.com/zCargan/TFE/wiki/Présentation-de-mon-client)
    - [Description des attentes du projet]
    - [Descriptions du profil des utilisateurs cibles]
    - [Réunions]
