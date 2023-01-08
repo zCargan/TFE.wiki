@@ -74,7 +74,7 @@ Mon choix frontend étant le plus compliqué (utilisation de composants afin de 
 
 Il me fallait un backend simple d'utilisation avec RéactJS, permettant une intégration parfaite et simple du framework.
 
-Au niveau du backend, plusieurs choix étaient disponible : 
+Au niveau du backend, [plusieurs choix](https://appwrk.com/best-backend-for-react#:~:text=js%20is%20the%20best%20backend,to%20solve%20all%20database%20queries.&text=The%20combination%20of%20React%20for,will%20handle%20multiple%20simultaneous%20requests.) étaient disponible : 
 
 
 ![backend pour react](https://user-images.githubusercontent.com/64102236/211216591-c23e8214-d8b8-4112-8991-e4be51727e24.png)
