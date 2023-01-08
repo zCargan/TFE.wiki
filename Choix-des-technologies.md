@@ -76,6 +76,9 @@ Il me fallait un backend simple d'utilisation avec RéactJS, permettant une int�
 
 Au niveau du backend, plusieurs choix étaient disponible : 
 
+
+![backend pour react](https://user-images.githubusercontent.com/64102236/211216591-c23e8214-d8b8-4112-8991-e4be51727e24.png)
+
 --- 
 
 ### 1) Serverless : 
