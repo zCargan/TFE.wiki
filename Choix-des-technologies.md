@@ -19,7 +19,6 @@ React est le plus populaire et le plus utilisé des trois. C'est un framework d�
 
 
 Le tableau ci dessous regroupe les spécifications de chaque langage, permettant de se rendre compte de manière plus visuelle les caractéristiques de chaque langage : 
-![193556699-584a530b-0c34-4293-9337-16b4134f222f](https://user-images.githubusercontent.com/64102236/211196369-4195f8ac-41cd-433b-9d91-2f7edda8f0b6.png)
 
 ![194326913-d4389f9f-f3e0-48a0-a329-1e45ac026c68](https://user-images.githubusercontent.com/64102236/211196370-e2a97058-0043-4834-a6ce-e58d952c94e4.png)
 
