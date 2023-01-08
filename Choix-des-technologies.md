@@ -53,13 +53,18 @@ Le tableau ci dessous regroupe les spécifications de chaque langage, permettant
 
 --- 
 
-Au vu de toute cette analyse, mon choix s'est porté sur le choix suivant : **RéactJS** et ce, pour les raisons suivantes : 
+Au vu de toute cette analyse, mon choix s'est porté sur le choix suivant : **RéactJS** 
 
-1) Grosse communauté
-2) Utilisation de composants
-3) Performance
-4) Réact Natif pour une éventuelle adaptation sur mobile
-5) Flexibilité
+![react](https://user-images.githubusercontent.com/64102236/211215167-ca52236b-e026-4f85-84c2-16dad1d3af0e.png)
+
+
+et ce, pour les raisons suivantes : 
+
+1) Grosse communauté : Elle pourra m'aider pour les parties plus technique de mon travail
+2) Utilisation de composants : Permettra de définir une fois la structure d'un élément, et la rendra utilisable partout
+3) Performance : Framework ayant fait ses preuves
+4) Réact Natif pour une éventuelle adaptation sur mobile : piste d'amélioration possible ouverte et accessible
+5) Flexibilité : Possède une DOM virtuelle sur laquelle sur laquelle sont rattachés tous les éléments
 
 
 
