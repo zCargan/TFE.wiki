@@ -9,7 +9,10 @@ Angular est un framework très puissant dévellopé par google . Il est plus lou
 ---
 2) VueJS : 
 
-Vue est le plus récent. Vue a connu un gain de popularité au cours des dernières années et ce notamment pour sa facilité d'apprentissage. Il est réactif et permet lui aussi de faire des single page application. L'utilisation de SFC (single file component) permet une intégration simple à imaginer et à mettre en place par un petit groupe. Les avantages de VueJS est la flexibilité, légèreté et sa rapidité. Tous ceci permet de créer un site web complexe, et rapide.
+Vue est le plus récent. Vue a connu un gain de popularité au cours des dernières années et ce notamment pour sa facilité d'apprentissage. Il est réactif et permet lui aussi de faire des single page application. L'utilisation de SFC (single file component) permet une intégration simple à imaginer et à mettre en place par un petit groupe. Les avantages de VueJS est la flexibilité, légèreté et sa rapidité. Tous ceci permet de créer un site web complexe, et rapide. Vue est constitué de nombreuses librairies que l'on peut inclure au fur et à mesure du développement de notre application. Nous ne devons pas maitriser tous le packages afin de pouvoir produire un produit simple. Son développeur est [Evan You](https://evanyou.me), ce qui peut être vu pour un point négatif vue que le projet peut s'arrêter pour des raisons personnelles, il n'y a pas de grosse sociétés derrière.
+
+
+Il est la synthèse entre les grands Angular et ReactJs : il utilise des composants réactifs et réutilisables avec une syntaxe simple qui est populaire et très simple à comprendre. 
 
 ---
 
