@@ -4,12 +4,12 @@
 
 1) Angular : 
 
-Angular est un framework très puissant dévellopé par google [source 1](https://github.com/zCargan/Projet-int-gration/wiki/Bibliographie#graphe-de-justification-). Il est plus lourd et serait moins performant que les 2 autres [source 3](https://github.com/zCargan/Projet-int-gration/wiki/Bibliographie#source-3--reactjs-vs-angular-vs-vuejs). Un énorme avantage de ce dernier est qu'il a été dévellopé par google, et toujours maintenu: les problèmes possibles avec ce framework seront vite corrigés, permettant au Angular de toujours progressé [source 4](https://github.com/zCargan/Projet-int-gration/wiki/Bibliographie#source-4--avantages-et-inconv%C3%A9nients-dangular). Le langage de programmation principale est le TypeScript [source 4](https://github.com/zCargan/Projet-int-gration/wiki/Bibliographie#source-4--avantages-et-inconv%C3%A9nients-dangular). LA grande communauté de ce framework en fait une de ses forces . En effet, tous les tutos et aides disponibles sur internet en fait un choix judicieux.
+Angular est un framework très puissant dévellopé par google . Il est plus lourd et serait moins performant que les 2 autre. Un énorme avantage de ce dernier est qu'il a été dévellopé par google, et toujours maintenu: les problèmes possibles avec ce framework seront vite corrigés, permettant au Angular de toujours progressé. Le langage de programmation principale est le TypeScript. La grande communauté de ce framework en fait une de ses forces . En effet, tous les tutos et aides disponibles sur internet en fait un choix judicieux.
 
 ---
 2) VueJS : 
 
-Vue est le plus récent. Vue a connu un gain de popularité au cours des dernières années et ce notamment pour sa facilité d'apprentissage. Il est réactif et permet lui aussi de faire des single page application. L'utilisation de SFC (single file component) permet une intégration simple à imaginer et à mettre en place par un petit groupe [source 3](https://github.com/zCargan/Projet-int-gration/wiki/Bibliographie#source-3--reactjs-vs-angular-vs-vuejs). Les avantages de VueJS est la flexibilité, légèreté et sa rapidité [source 5](https://github.com/zCargan/Projet-int-gration/wiki/Bibliographie#source-5--quels-avantages-et-inconv%C3%A9nients-dopter-pour-vuejs). Tous ceci permet de créer un site web complexe, et rapide.
+Vue est le plus récent. Vue a connu un gain de popularité au cours des dernières années et ce notamment pour sa facilité d'apprentissage. Il est réactif et permet lui aussi de faire des single page application. L'utilisation de SFC (single file component) permet une intégration simple à imaginer et à mettre en place par un petit groupe. Les avantages de VueJS est la flexibilité, légèreté et sa rapidité. Tous ceci permet de créer un site web complexe, et rapide.
 
 ---
 
