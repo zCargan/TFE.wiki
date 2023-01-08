@@ -6,6 +6,9 @@ https://esokia.com/fr/expertises/developpement-react#:~:text=L'avantage%20est%20
 
 => react avantages
 
+### Article 2 : 
+
+=> GOAT = https://blog.dyma.fr/quel-framework-choisir-angular-vue-js-ou-react/amp/?campaignId=18785604935&device=c&utm_source=google&gclid=CjwKCAiA8OmdBhAgEiwAShr405-RCAdLjFTnCfMA9wiUVRla0_01SVtMG7vThc5KF9jpM4MFgB9gfRoCX6oQAvD_BwE
 
 ### Images
 
