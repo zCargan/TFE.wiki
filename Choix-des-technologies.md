@@ -15,8 +15,29 @@ Qu'est ce que le serverless?
 
 **Avantages du serverless** :
 
+* Auto-scaling : 
+Application autant fonctionnelle pour n'importe quel nombre d'utilisateur. 
+
+Très utile si l'application deviens rapidement fort utilisée, car aucun travail à fournir pour l'adapter.
+
+
+* Pas d'`over / under provisioning` :  
+
+Pas de serveur sous/sur utilisé. Le serverless d'adapte à la demande de ressource nécessaire
+
+* Intégration continune via Git : 
+
+Permet de gérer le développement continu
 
 **Inconvéniants du serverless** :
+
+* Prédication des coûts : 
+
+Prix concret "inconnu" avant la facture. Vu que mon projet pars de 0, je n'ai aucune idée du prix moyen du serverless
+
+* Attaque DDOS dangereuses : 
+
+Vu que je paye le prix des microtraitements, une grosse attaque DDOS me coutera cher en traintement
 
 ### NodeJS : 
 
