@@ -24,6 +24,13 @@ Vue est le plus récent. Vue a connu un gain de popularité au cours des derniè
 
 Il est la synthèse entre les grands Angular et ReactJs : il utilise des composants réactifs et réutilisables avec une syntaxe simple qui est populaire et très simple à comprendre. 
 
+Avantages | Inconvéniant 
+--- | ---------- 
+Facile à prendre en main | Pas de soutient [GAFAM](https://www.lexpress.fr/economie/gafam-les-nouveaux-rois-du-monde_2144438.html#:~:text=Ils%20s%27appellent%20Google%2C%20Apple,et%20l%27explosion%20du%20numérique.)
+Popularité croissante | Un seul contributeur à plein temps
+Flexible et complet |
+Performant |
+Très adapté pour des petites/moyennes application | 
 ---
 
 3) ReactJS
