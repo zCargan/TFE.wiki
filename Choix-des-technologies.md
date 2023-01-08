@@ -1,5 +1,21 @@
 # Frontend
 
+--- 
+
+1) Angular : 
+
+Angular est un framework très puissant dévellopé par google [source 1](https://github.com/zCargan/Projet-int-gration/wiki/Bibliographie#graphe-de-justification-). Il est plus lourd et serait moins performant que les 2 autres [source 3](https://github.com/zCargan/Projet-int-gration/wiki/Bibliographie#source-3--reactjs-vs-angular-vs-vuejs). Un énorme avantage de ce dernier est qu'il a été dévellopé par google, et toujours maintenu: les problèmes possibles avec ce framework seront vite corrigés, permettant au Angular de toujours progressé [source 4](https://github.com/zCargan/Projet-int-gration/wiki/Bibliographie#source-4--avantages-et-inconv%C3%A9nients-dangular). Le langage de programmation principale est le TypeScript [source 4](https://github.com/zCargan/Projet-int-gration/wiki/Bibliographie#source-4--avantages-et-inconv%C3%A9nients-dangular). LA grande communauté de ce framework en fait une de ses forces . En effet, tous les tutos et aides disponibles sur internet en fait un choix judicieux.
+
+---
+2) VueJS : 
+
+Vue est le plus récent. Vue a connu un gain de popularité au cours des dernières années et ce notamment pour sa facilité d'apprentissage. Il est réactif et permet lui aussi de faire des single page application. L'utilisation de SFC (single file component) permet une intégration simple à imaginer et à mettre en place par un petit groupe [source 3](https://github.com/zCargan/Projet-int-gration/wiki/Bibliographie#source-3--reactjs-vs-angular-vs-vuejs). Les avantages de VueJS est la flexibilité, légèreté et sa rapidité [source 5](https://github.com/zCargan/Projet-int-gration/wiki/Bibliographie#source-5--quels-avantages-et-inconv%C3%A9nients-dopter-pour-vuejs). Tous ceci permet de créer un site web complexe, et rapide.
+
+---
+
+3) ReactJS
+
+React est le plus populaire et le plus utilisé des trois. C'est un framework développé et entretenu par facebook ([source 3](https://github.com/zCargan/Projet-int-gration/wiki/Bibliographie#source-3--reactjs-vs-angular-vs-vuejs)) qui est utilisé par plus de 2 millions de sites web. Il est très documenté [source 3](https://github.com/zCargan/Projet-int-gration/wiki/Bibliographie#source-3--reactjs-vs-angular-vs-vuejs), très demandé dans le monde du travail et réactif. Sa grande documentation nous a vraiment motivé à essayer ce langage, une grande partie du groupe ne l'ayant jamais essayé. De plus, react native, un langage de développement pour application mobile, ressemble en grande partie à réact, avec des modifications évidement. Il est relativement facile à apprendre, mais demande une grande maitrise pour être utilisé à la perfection [source 3](https://github.com/zCargan/Projet-int-gration/wiki/Bibliographie#source-3--reactjs-vs-angular-vs-vuejs)
 
 # Backend
 
@@ -53,6 +69,7 @@ Cette dernière ne dépend pas de nous. Nous devons donc faire attention à ne p
 **CONCLUSION** : le serverless permet de ne payer que pour ce que l'on utilise réellement, sans avoir à se soucier de la gestion et des maintenances des serveurs
 
 ### 2) NodeJS : 
+
 
 
 
