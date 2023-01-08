@@ -13,6 +13,8 @@ Qu'est ce que le serverless?
 
 L'informatique [sans serveur](https://www.cloudflare.com/fr-fr/learning/serverless/what-is-serverless/) est une méthode qui fournit des services backend facturés sur la base de leur utilisation. Les serveurs sont toujours utilisés, mais une entreprise qui obtient des services backend d'un fournisseur sans serveur est facturée en fonction de l'utilisation, et non d'une quantité fixe de bande passante ou du nombre de serveurs.
 
+---
+
 **Avantages du serverless** :
 
 1) Auto-scaling : 
@@ -31,6 +33,7 @@ Permet de gérer le développement continu
 
 4) Toute les contraintes sont prises en charge par le fournisseur cloud
 
+---
 
 **Inconvéniants du serverless** :
 
