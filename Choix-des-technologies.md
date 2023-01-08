@@ -80,13 +80,13 @@ Au niveau du backend, [plusieurs choix](https://appwrk.com/best-backend-for-reac
 Afin de rester dans l'écosystème Javascript, je vais opter pour NodeJS où ExpressJS
 
 --- 
+### 1) ExpressJS :
 
-### 1) NodeJS :
 
 
 --- 
 
-### 2) ExpressJS : 
+### 2) NodeJS :
 
 
 Une autre possibilitée possible est également l'utilsation de Serverless...
