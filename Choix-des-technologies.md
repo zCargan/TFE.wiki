@@ -26,6 +26,19 @@ Le tableau ci dessous regroupe les spécifications de chaque langage, permettant
 
 ![194326913-d4389f9f-f3e0-48a0-a329-1e45ac026c68](https://user-images.githubusercontent.com/64102236/211196370-e2a97058-0043-4834-a6ce-e58d952c94e4.png)
 
+Langage| Avantages | Inconvéniant | 
+--- | ------------- | ---------- | 
+Angular | 
+* Très populaire pour les grosses et moyennes entreprises 
+* Permet une bonne productivitée
+* Idéal pour de larges projets grâce à son écriture orientée
+* Performant
+* Soutient par Google et sa grosse communautée
+| 
+* Long et complexe à apprendre
+* Moins de liberté
+* Pas adapté aux petits projets sans complexité
+
 
 # Backend
 
