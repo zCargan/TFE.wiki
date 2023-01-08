@@ -70,9 +70,13 @@ et ce, pour les raisons suivantes :
 
 # Backend
 
-Au niveau du backend, plusieurs choix étaient disponible :
+Mon choix frontend étant le plus compliqué (utilisation de composants afin de pouvoir réadapter les composants aux désirs des utilisateurs). 
 
-Parmis le larges choix, ces derniers ressortaient du lots, proposant chacun des avantages.
+Il me fallait un backend simple d'utilisation avec RéactJS, permettant une intégration parfaite et simple du framework.
+
+Au niveau du backend, plusieurs choix étaient disponible : 
+
+--- 
 
 ### 1) Serverless : 
 
@@ -118,6 +122,8 @@ Cette dernière ne dépend pas de nous. Nous devons donc faire attention à ne p
 
 
 **CONCLUSION** : le serverless permet de ne payer que pour ce que l'on utilise réellement, sans avoir à se soucier de la gestion et des maintenances des serveurs
+
+--- 
 
 ### 2) NodeJS : 
 
