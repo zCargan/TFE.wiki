@@ -25,9 +25,12 @@ Très utile si l'application deviens rapidement fort utilisée, car aucun travai
 
 Pas de serveur sous/sur utilisé. Le serverless d'adapte à la demande de ressource nécessaire
 
-* Intégration continune via Git : 
+3) Intégration continune via Git : 
 
 Permet de gérer le développement continu
+
+4) Toute les contraintes sont prises en charge par le fournisseur cloud
+
 
 **Inconvéniants du serverless** :
 
@@ -38,6 +41,9 @@ Prix concret "inconnu" avant la facture. Vu que mon projet pars de 0, je n'ai au
 * Attaque DDOS dangereuses : 
 
 Vu que je paye le prix des microtraitements, une grosse attaque DDOS me coutera cher en traintement
+
+
+**CONCLUSION** : le serverless permet de ne payer que pour ce que l'on utilise réellement, sans avoir à se soucier de la gestion et des maintenances des serveurs
 
 ### NodeJS : 
 
