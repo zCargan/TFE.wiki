@@ -7,7 +7,7 @@ Au niveau du backend, plusieurs choix étaient disponible :
 
 Parmis le larges choix, ces derniers ressortaient du lots, proposant chacun des avantages.
 
-### Serverless : 
+### 1) Serverless : 
 
 Qu'est ce que le serverless?
 
