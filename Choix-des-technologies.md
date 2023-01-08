@@ -79,9 +79,24 @@ Au niveau du backend, [plusieurs choix](https://appwrk.com/best-backend-for-reac
 
 ![backend pour react](https://user-images.githubusercontent.com/64102236/211216591-c23e8214-d8b8-4112-8991-e4be51727e24.png)
 
+
+Afin de rester dans l'écosystème Javascript, je vais opter pour NodeJS où ExpressJS
+
 --- 
 
-### 1) Serverless : 
+### 1) NodeJS :
+
+
+--- 
+
+### 2) ExpressJS : 
+
+--- 
+
+
+Une autre possibilitée possible est également l'utilsation de Serverless...
+
+### 3) Serverless : 
 
 Qu'est ce que le serverless?
 
