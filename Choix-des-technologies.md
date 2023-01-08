@@ -15,13 +15,13 @@ L'informatique [sans serveur](https://www.cloudflare.com/fr-fr/learning/serverle
 
 **Avantages du serverless** :
 
-* Auto-scaling : 
+1) Auto-scaling : 
 Application autant fonctionnelle pour n'importe quel nombre d'utilisateur. 
 
 Très utile si l'application deviens rapidement fort utilisée, car aucun travail à fournir pour l'adapter.
 
 
-* Pas d'`over / under provisioning` :  
+2) Pas d'`over / under provisioning` :  
 
 Pas de serveur sous/sur utilisé. Le serverless d'adapte à la demande de ressource nécessaire
 
