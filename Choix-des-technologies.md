@@ -37,6 +37,13 @@ Très adapté pour des petites/moyennes application |
 
 React est le plus populaire et le plus utilisé des trois. C'est un framework développé et entretenu par facebook qui est utilisé par plus de 2 millions de sites web. L'entreprise l'a dévelopé pour répondre à des problématiques de performances que l'on recontrait à l'époque. Il est léger et optimisé pour gérer un trafic très important. Il est très documenté, très demandé dans le monde du travail et réactif. Sa grande documentation motive réellement à essayer ce langage. De plus, react native, un langage de développement pour application mobile, ressemble en grande partie à réact, avec des modifications évidement. Il est relativement facile à apprendre, mais demande une grande maitrise pour être utilisé à la perfection.
 
+Avantages | Inconvéniant 
+--- | ---------- 
+Facile à prendre en main | Pas de gestion d'état ni de routeur officiel
+Framework le plus répandu et le plus populaire | Nécessite un bon niveau en Javascript
+Performant
+Excellent soutient de Facebook et sa communauté
+
 --- 
 
 Le tableau ci dessous regroupe les spécifications de chaque langage, permettant de se rendre compte de manière plus visuelle les caractéristiques de chaque langage : 
