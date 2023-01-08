@@ -17,6 +17,13 @@ Vue est le plus récent. Vue a connu un gain de popularité au cours des derniè
 
 React est le plus populaire et le plus utilisé des trois. C'est un framework développé et entretenu par facebook qui est utilisé par plus de 2 millions de sites web. Il est très documenté, très demandé dans le monde du travail et réactif. Sa grande documentation motive réellement à essayer ce langage. De plus, react native, un langage de développement pour application mobile, ressemble en grande partie à réact, avec des modifications évidement. Il est relativement facile à apprendre, mais demande une grande maitrise pour être utilisé à la perfection.
 
+
+Le tableau ci dessous regroupe les spécifications de chaque langage, permettant de se rendre compte de manière plus visuelle les caractéristiques de chaque langage : 
+![193556699-584a530b-0c34-4293-9337-16b4134f222f](https://user-images.githubusercontent.com/64102236/211196369-4195f8ac-41cd-433b-9d91-2f7edda8f0b6.png)
+
+![194326913-d4389f9f-f3e0-48a0-a329-1e45ac026c68](https://user-images.githubusercontent.com/64102236/211196370-e2a97058-0043-4834-a6ce-e58d952c94e4.png)
+
+
 # Backend
 
 Au niveau du backend, plusieurs choix étaient disponible :
