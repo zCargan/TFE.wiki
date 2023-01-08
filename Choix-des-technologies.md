@@ -8,7 +8,7 @@ Angular est un framework très puissant dévellopé par google . Il est plus lou
 
 
 Avantages | Inconvéniant | 
-------------- | ---------- | 
+---| ---------- | 
 Très populaire pour les grosses et moyennes entreprises | Long et complexe à apprendre
 Permet une bonne productivitée | Moins de liberté
 Idéal pour de larges projets grâce à son écriture orientée |Pas adapté aux petits projets sans complexité
