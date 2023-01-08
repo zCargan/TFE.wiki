@@ -51,6 +51,17 @@ Le tableau ci dessous regroupe les spécifications de chaque langage, permettant
 ![194326913-d4389f9f-f3e0-48a0-a329-1e45ac026c68](https://user-images.githubusercontent.com/64102236/211196370-e2a97058-0043-4834-a6ce-e58d952c94e4.png)
 
 
+--- 
+
+Au vu de toute cette analyse, mon choix s'est porté sur le choix suivant : **RéactJS ** et ce, pour les raisons suivantes : 
+
+1) Grosse communauté
+2) Utilisation de composants
+3) Performance
+4) Réact Natif pour une éventuelle adaptation sur mobile
+5) 
+
+
 
 # Backend
 
