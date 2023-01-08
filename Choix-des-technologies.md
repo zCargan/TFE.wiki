@@ -53,13 +53,13 @@ Le tableau ci dessous regroupe les spécifications de chaque langage, permettant
 
 --- 
 
-Au vu de toute cette analyse, mon choix s'est porté sur le choix suivant : **RéactJS ** et ce, pour les raisons suivantes : 
+Au vu de toute cette analyse, mon choix s'est porté sur le choix suivant : **RéactJS** et ce, pour les raisons suivantes : 
 
 1) Grosse communauté
 2) Utilisation de composants
 3) Performance
 4) Réact Natif pour une éventuelle adaptation sur mobile
-5) 
+5) Flexibilité
 
 
 
