@@ -6,6 +6,16 @@
 
 Angular est un framework très puissant dévellopé par google . Il est plus lourd et serait moins performant que les 2 autre. Un énorme avantage de ce dernier est qu'il a été dévellopé par google, et toujours maintenu: les problèmes possibles avec ce framework seront vite corrigés, permettant au Angular de toujours progressé. Le langage de programmation principale est le TypeScript. La grande communauté de ce framework en fait une de ses forces . En effet, tous les tutos et aides disponibles sur internet en fait un choix judicieux.
 
+
+ Avantages | Inconvéniant | 
+ ------------- | ---------- | 
+Très populaire pour les grosses et moyennes entreprises | Long et complexe à apprendre
+Permet une bonne productivitée | Moins de liberté
+Idéal pour de larges projets grâce à son écriture orientée |Pas adapté aux petits projets sans complexité
+Performant |
+Soutient par Google et sa grosse communautée |
+
+
 ---
 2) VueJS : 
 
@@ -26,18 +36,6 @@ Le tableau ci dessous regroupe les spécifications de chaque langage, permettant
 
 ![194326913-d4389f9f-f3e0-48a0-a329-1e45ac026c68](https://user-images.githubusercontent.com/64102236/211196370-e2a97058-0043-4834-a6ce-e58d952c94e4.png)
 
-Langage| Avantages | Inconvéniant | 
---- | ------------- | ---------- | 
-Angular | 
-* Très populaire pour les grosses et moyennes entreprises 
-* Permet une bonne productivitée
-* Idéal pour de larges projets grâce à son écriture orientée
-* Performant
-* Soutient par Google et sa grosse communautée
-| 
-* Long et complexe à apprendre
-* Moins de liberté
-* Pas adapté aux petits projets sans complexité
 
 
 # Backend
