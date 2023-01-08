@@ -34,13 +34,17 @@ Permet de gérer le développement continu
 
 **Inconvéniants du serverless** :
 
-* Prédication des coûts : 
+1) Prédication des coûts : 
 
 Prix concret "inconnu" avant la facture. Vu que mon projet pars de 0, je n'ai aucune idée du prix moyen du serverless
 
-* Attaque DDOS dangereuses : 
+2) Attaque DDOS dangereuses : 
 
-Vu que je paye le prix des microtraitements, une grosse attaque DDOS me coutera cher en traintement
+Vu que je paye le prix des microtraitements, une grosse attaque DDOS me coutera cher en traitement
+
+3) La sécuritée : 
+
+Cette dernière ne dépend pas de nous. Nous devons donc faire attention à ne pas négliger ces aspects sécurité. Nous devons avoir des garanties sur la sécurité des données et sur la gestion des serveurs
 
 
 **CONCLUSION** : le serverless permet de ne payer que pour ce que l'on utilise réellement, sans avoir à se soucier de la gestion et des maintenances des serveurs
