@@ -52,7 +52,7 @@ Cette dernière ne dépend pas de nous. Nous devons donc faire attention à ne p
 
 **CONCLUSION** : le serverless permet de ne payer que pour ce que l'on utilise réellement, sans avoir à se soucier de la gestion et des maintenances des serveurs
 
-### NodeJS : 
+### 2) NodeJS : 
 
 
 
