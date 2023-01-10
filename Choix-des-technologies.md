@@ -81,44 +81,44 @@ Afin de rester dans l'écosystème Javascript, je vais opter pour NodeJS où Exp
 
 --- 
 ### 1) ExpressJS :
----
+
 **Express.js/express** est le framework backend le plus populaire pour Node.js, et il fait partie intégrante de l'écosystème JavaScript. Il est utilisé pour produire des applications web monopages, multipages et hybrides.
 Il est devenu la norme pour le développement d'application backend avec Node.js, et il constitue la partie backend que l'on appelle la pile MERN.
 
 
-Qu'est ce que MERN?
+* Qu'est ce que MERN?
 
 MERN signifie MongoDB, Express JS, Reactjs et Node.js
 
-Avantages de Express.js : 
+#### **Avantages de Express.js : **
 
 
-Flexible et rapide : 
+1) Flexible et rapide : 
 
 Le framework Express.js est le plus rapide de tous les autres frameworks Node.js. Il permet de développer rapidement des applications. Il propose également des fonctionnalités riches telles qu'un excellent système de routage, intergiciels et la négociation de contenu dès l'installation
 
 
-Evolutivité 
+2) Evolutivité : 
 
 Beaucoup d'entreprises utilisent Express.js, le rendant très évolutif au fil des années. Il possède d'excellents modules et packquets ou encore ressource permettant de créer de meilleurs applications. Ces entreprises permettent des nouveautées constantes dans la gestion et l'appart de paquets.
 
 
-Grande communautée :
+3) Grande communautée :
 
 Au vue de la popularitée du framework, il dispose d'une énorme communauté qui poste beaucoup de documentation sur internet. Sa communauté lui permet d'avoir de nombreux packages et de ressources. Il possède également le support de Google, donnant de la sorte la possibilitée de créer des paquets de ressources extensibles pour faciliter son dévellopement.
 
-Puissant système de routage : 
+4) Puissant système de routage : 
 
 Le framework possède un du système de routage le plus puissant et le plus robuste. On peut diviser notre système de routage en fichiers faciles à gérer en utilisasant l'instance de routeur du framework
 
-Middleware : 
+5) Middleware : 
 
 Qu'est ce qu'un middleware. Ca permet d'effectuer un traitement avec celui effectué par les routes. Grâce à express, de nombreux middlewares seront disponible comme pour la gestion des cookies, gérer les sessions, connexions utilisateur, les paramètres de l'URL, les données POST, les entêtes de sécurité et d'autre encore.
-
 Tous ceci est utile afin d'intercepter le flux de l'application
 
 
-Ce [lien](https://hotframeworks.com) répertorie les différents framework web, classé par popularité selon github, stack overflow et overall. Express se positionne au dessus de flask ou encore symfony.
+
+Ce **[lien]**(https://hotframeworks.com) répertorie les différents framework web, classé par popularité selon github, stack overflow et overall. Express se positionne au dessus de flask ou encore symfony.
 
 
 --- 
