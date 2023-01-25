@@ -1,3 +1,9 @@
+## Analyse : 
+
+### Article 1 : 
+Wazzou : 
+https://www.youtube.com/watch?v=-1dQoa96mc0
+
 ## Frontend
 
 ### Articles 1 : 
