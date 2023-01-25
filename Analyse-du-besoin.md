@@ -37,7 +37,8 @@ Les informations relatives au compte seront les suivantes :
 ```
 {
  "email" : xxx,
- "password" : xxx
+ "password" : xxx,
+ "status" : xxx,
  "exercices_realises": ["id1", "id2", ...]
 }
 ```
